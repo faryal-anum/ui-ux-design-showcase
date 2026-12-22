@@ -49,6 +49,28 @@ A deep navy and teal finance app designed to make a monthly position readable in
 
 ---
 
+---
+
+## Lumen AI · Generative UI assistant
+
+![Lumen AI assistant app screens](assets/ai-assistant-board.svg)
+
+An AI assistant that replies with structured, actionable cards instead of plain paragraphs. The model streams typed components (itinerary card, table, chart) that render natively in the chat, every factual claim carries a tappable source citation, voice input shows a live editable transcript, and accessibility settings are a first-class screen rather than a footnote.
+
+| Screen | What it does |
+|---|---|
+| Chat home | Greeting, gradient ask hero, prompt starter cards for planning, comparing, drafting, and explaining, recent threads, composer with voice |
+| Generative card result | Streaming indicator, priced itinerary card with spend-by-day bars, Save and Refine actions inside the answer |
+| Source citations | Inline citation markers, confidence chip, numbered source cards with freshness, honest unverified-content warning |
+| Voice input | Listening state with live waveform, editable transcript, understood-intent card before sending |
+| Settings / accessibility | Large text, high contrast, reduce motion, captions, and haptics toggles with a live text-size preview |
+
+**Palette:** ![#6D4AFF](https://img.shields.io/badge/-%236D4AFF-6D4AFF) `#6D4AFF` primary violet · ![#0B8F84](https://img.shields.io/badge/-%230B8F84-0B8F84) `#0B8F84` teal · ![#191430](https://img.shields.io/badge/-%23191430-191430) `#191430` ink · ![#EFEBFF](https://img.shields.io/badge/-%23EFEBFF-EFEBFF) `#EFEBFF` soft violet · ![#E6F7F4](https://img.shields.io/badge/-%23E6F7F4-E6F7F4) `#E6F7F4` soft teal
+
+**Typography:** Inter, tabular figures for prices, letter-spaced micro labels for eyebrows and section tags.
+
+Full design notes, flows, and WCAG 2.2 AA accessibility decisions live in [docs/ai-assistant-design.md](docs/ai-assistant-design.md); design tokens, component specs, and a sample generated-card payload are in [examples/ai-assistant-components.json](examples/ai-assistant-components.json), with a standalone preview at [examples/ai-assistant-components.html](examples/ai-assistant-components.html).
+
 ## Forkful · Food delivery
 
 ![Forkful food delivery app screens](assets/forkful-food-delivery.svg)
