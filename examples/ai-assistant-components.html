@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen AI · Component Preview</title>
+<style>
+  :root{--primary:#6D4AFF;--teal:#0B8F84;--ink:#191430;--muted:#5B5675;--bg:#F7F7FC;--soft:#EFEBFF;--soft2:#E6F7F4;--line:#E4E1F2;--warn-bg:#FFF8E6;--warn:#7A5A00}
+  *{box-sizing:border-box} body{margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+  main{max-width:1080px;margin:0 auto;padding:40px 24px 64px}
+  h1{font-size:34px;margin:8px 0 6px} .eyebrow{color:var(--primary);font-weight:800;letter-spacing:1.5px;font-size:12px;text-transform:uppercase}
+  .sub{color:var(--muted);max-width:70ch;line-height:1.55}
+  img.board{width:100%;height:auto;border-radius:24px;border:1px solid var(--line);background:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px}
+  .card h2{font-size:17px;margin:0 0 12px}
+  .chip{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--primary);font-weight:700;font-size:12px;margin:0 6px 8px 0}
+  .chip.teal{background:var(--soft2);color:var(--teal)}
+  .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+  .row b{font-variant-numeric:tabular-nums} .muted{color:var(--muted);font-size:13px}
+  .btn{display:inline-block;min-height:44px;padding:12px 20px;border-radius:16px;background:var(--primary);color:#fff;font-weight:800;border:0;font-size:14px;cursor:pointer}
+  .btn.ghost{background:#fff;color:var(--primary);border:1px solid var(--line)}
+  .warn{background:var(--warn-bg);color:var(--warn);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5}
+  .swatches{display:flex;flex-wrap:wrap;gap:10px} .sw{width:92px;font-size:11px;color:var(--muted)}
+  .sw i{display:block;height:44px;border-radius:12px;border:1px solid var(--line);margin-bottom:6px}
+  a{color:var(--primary)} footer{margin-top:36px;color:var(--muted);font-size:13px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">UI/UX Design Showcase · New concept</p>
+  <h1>Lumen AI — generative UI assistant</h1>
+  <p class="sub">An assistant that replies with structured, actionable cards instead of plain
+  paragraphs: streaming components, tappable source citations, voice input with a live
+  transcript, and accessibility settings as a first-class screen. Original concept;
+  names, prices and data are illustrative.</p>
+
+  <img class="board" src="../assets/ai-assistant-board.svg" alt="Five phone screens: chat home, generative card result, source citations, voice input, and accessibility settings">
+
+  <div class="grid">
+    <section class="card" aria-label="Generated card example">
+      <h2>Lisbon · 2 days <span class="chip">€372 total</span></h2>
+      <div class="row"><span>Stay · Alfama loft<br><span class="muted">2 nights · tram 28 at door</span></span><b>€148</b></div>
+      <div class="row"><span>Food · 4 spots<br><span class="muted">Pastéis, market lunch</span></span><b>€96</b></div>
+      <div class="row"><span>Transit pass<br><span class="muted">48h metro + tram</span></span><b>€28</b></div>
+      <div class="row"><span>Buffer &amp; tickets<br><span class="muted">Fado night, viewpoints</span></span><b>€100</b></div>
+      <p class="muted">Generated card · check prices before booking</p>
+      <button class="btn" type="button">Save plan</button>
+      <button class="btn ghost" type="button">Refine</button>
+    </section>
+
+    <section class="card" aria-label="Citations example">
+      <h2>Answer with sources <span class="chip teal">Confidence 92%</span></h2>
+      <p style="line-height:1.6;font-size:14px">Tram 28 is the scenic route through Alfama and
+      Graça, best before 9am to avoid queues. <a href="#source-1" aria-label="Source 1">[1]</a>
+      A 48-hour pass covers metro, tram and the Santa Justa lift.
+      <a href="#source-2" aria-label="Source 2">[2]</a></p>
+      <div class="row" id="source-1"><span><b>1 · visitlisboa.com</b><br><span class="muted">Tram 28 route &amp; stops · Updated May 2026</span></span><span aria-hidden="true">↗</span></div>
+      <div class="row" id="source-2"><span><b>2 · carris.pt</b><br><span class="muted">48h pass · fares &amp; validity · Official operator</span></span><span aria-hidden="true">↗</span></div>
+      <p class="warn">⚠ Prices change. Lumen flags anything it could not verify.</p>
+    </section>
+
+    <section class="card" aria-label="Palette">
+      <h2>Palette</h2>
+      <div class="swatches">
+        <span class="sw"><i style="background:#6D4AFF"></i>#6D4AFF<br>Primary</span>
+        <span class="sw"><i style="background:#0B8F84"></i>#0B8F84<br>Teal</span>
+        <span class="sw"><i style="background:#191430"></i>#191430<br>Ink</span>
+        <span class="sw"><i style="background:#EFEBFF"></i>#EFEBFF<br>Soft violet</span>
+        <span class="sw"><i style="background:#E6F7F4"></i>#E6F7F4<br>Soft teal</span>
+        <span class="sw"><i style="background:#FFC857"></i>#FFC857<br>Amber</span>
+      </div>
+      <p class="muted">Tokens and component specs:
+      <a href="ai-assistant-components.json">ai-assistant-components.json</a> ·
+      Design notes: <a href="../docs/ai-assistant-design.md">docs/ai-assistant-design.md</a></p>
+    </section>
+  </div>
+
+  <footer>Faryal Anum — Software Engineer &amp; Graphic Designer · Original UI concept</footer>
+</main>
+</body>
+</html>
