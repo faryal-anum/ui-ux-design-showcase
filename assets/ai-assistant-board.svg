@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1824 940" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Lumen AI assistant app screens</title><desc id="desc">Five phone screens: chat home, generative card result, source citations, voice input, and accessibility settings.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFEBFF"/><stop offset="0.55" stop-color="#F3F1FF"/><stop offset="1" stop-color="#E2F6F1"/></linearGradient><linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D4AFF"/><stop offset="1" stop-color="#0B8F84"/></linearGradient></defs>
+<rect x="0" y="0" width="1824" height="940" rx="0" fill="url(#bg)"/>
+<circle cx="1740" cy="40" r="170" fill="#6D4AFF" opacity="0.1"/>
+<circle cx="40" cy="900" r="140" fill="#0B8F84" opacity="0.1"/>
+<circle cx="920" cy="880" r="90" fill="#FFC857" opacity="0.14"/>
+<rect x="60" y="48" width="48" height="6" rx="3" fill="#6D4AFF"/>
+<text x="60" y="102" font-size="42" font-weight="800" fill="#191430" text-anchor="start">Lumen AI</text>
+<text x="60" y="130" font-size="16" font-weight="600" fill="#5B5675" text-anchor="start">Generative UI assistant  ·  streaming cards, cited answers, accessible by design</text>
+<text x="1764" y="102" font-size="16" font-weight="600" fill="#5B5675" text-anchor="end">AI assistant app · UI concept</text>
+<rect x="1504" y="112" width="260" height="30" rx="15" fill="#FFFFFF"/>
+<text x="1634.0" y="132" font-size="11.5" font-weight="700" fill="#6D4AFF" text-anchor="middle">5 SCREENS · DESIGN SYSTEM</text>
+<g transform="translate(60,150)">
+<rect x="6" y="14" width="312" height="660" rx="46" fill="#191430" opacity="0.16"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#17141F"/>
+<clipPath id="p1"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#p1)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="#F7F7FC"/>
+<text x="22" y="28" font-size="12" font-weight="700" fill="#191430" text-anchor="start">9:41</text>
+<text x="276" y="28" font-size="11" font-weight="700" fill="#5B5675" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#17141F"/>
+<circle cx="40" cy="72" r="20" fill="#6D4AFF"/>
+<text x="40" y="77" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">✦</text>
+<text x="70" y="66" font-size="12.5" font-weight="600" fill="#5B5675" text-anchor="start">Good morning</text>
+<text x="70" y="86" font-size="16" font-weight="800" fill="#191430" text-anchor="start">What shall we make?</text>
+<circle cx="262" cy="72" r="18" fill="#FFFFFF"/>
+<text x="262" y="78" font-size="15" font-weight="700" fill="#6D4AFF" text-anchor="middle">◐</text>
+<rect x="20" y="108" width="258" height="118" rx="24" fill="url(#hero)"/>
+<text x="38" y="140" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="start">Ask anything. Lumen replies</text>
+<text x="38" y="162" font-size="13.5" font-weight="500" fill="#EDE9FF" text-anchor="start">with cards you can act on,</text>
+<text x="38" y="182" font-size="13.5" font-weight="500" fill="#EDE9FF" text-anchor="start">not just paragraphs.</text>
+<rect x="38" y="192" width="104" height="30" rx="15" fill="#FFFFFF"/>
+<text x="90.0" y="212" font-size="11.5" font-weight="700" fill="#6D4AFF" text-anchor="middle">✦  Try a card</text>
+<rect x="152" y="192" width="104" height="30" rx="15" fill="#FFFFFF"/>
+<text x="204.0" y="212" font-size="11.5" font-weight="700" fill="#0B8F84" text-anchor="middle">◉  Speak</text>
+<text x="20" y="258" font-size="11" font-weight="800" fill="#5B5675" text-anchor="start" letter-spacing="1.5">START WITH</text>
+<rect x="20" y="272" width="124" height="80" rx="20" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="46" cy="298" r="15" fill="#EFEBFF"/>
+<text x="46" y="303" font-size="13" font-weight="800" fill="#6D4AFF" text-anchor="middle">◈</text>
+<text x="34" y="330" font-size="12.5" font-weight="800" fill="#191430" text-anchor="start">Plan my week</text>
+<text x="34" y="345" font-size="10" font-weight="500" fill="#5B5675" text-anchor="start">Calendar + focus</text>
+<rect x="154" y="272" width="124" height="80" rx="20" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="180" cy="298" r="15" fill="#E6F7F4"/>
+<text x="180" y="303" font-size="13" font-weight="800" fill="#0B8F84" text-anchor="middle">▦</text>
+<text x="168" y="330" font-size="12.5" font-weight="800" fill="#191430" text-anchor="start">Compare options</text>
+<text x="168" y="345" font-size="10" font-weight="500" fill="#5B5675" text-anchor="start">Table with sources</text>
+<rect x="20" y="364" width="124" height="80" rx="20" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="46" cy="390" r="15" fill="#FFF3D6"/>
+<text x="46" y="395" font-size="13" font-weight="800" fill="#9A6B00" text-anchor="middle">✎</text>
+<text x="34" y="422" font-size="12.5" font-weight="800" fill="#191430" text-anchor="start">Draft &amp; refine</text>
+<text x="34" y="437" font-size="10" font-weight="500" fill="#5B5675" text-anchor="start">Tone controls built in</text>
+<rect x="154" y="364" width="124" height="80" rx="20" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="180" cy="390" r="15" fill="#EFEBFF"/>
+<text x="180" y="395" font-size="13" font-weight="800" fill="#6D4AFF" text-anchor="middle">◎</text>
+<text x="168" y="422" font-size="12.5" font-weight="800" fill="#191430" text-anchor="start">Explain simply</text>
+<text x="168" y="437" font-size="10" font-weight="500" fill="#5B5675" text-anchor="start">ELI5 to expert slider</text>
+<text x="20" y="478" font-size="11" font-weight="800" fill="#5B5675" text-anchor="start" letter-spacing="1.5">RECENT</text>
+<rect x="20" y="492" width="258" height="44" rx="16" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="42" cy="514" r="13" fill="#EFEBFF"/>
+<text x="42" y="519" font-size="11" font-weight="800" fill="#6D4AFF" text-anchor="middle">✦</text>
+<text x="64" y="512" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Lisbon weekend plan</text>
+<text x="64" y="528" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">Card · 2 sources</text>
+<text x="262" y="519" font-size="16" font-weight="700" fill="#5B5675" text-anchor="end">›</text>
+<rect x="20" y="546" width="258" height="44" rx="16" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="42" cy="568" r="13" fill="#E6F7F4"/>
+<text x="42" y="573" font-size="11" font-weight="800" fill="#0B8F84" text-anchor="middle">▦</text>
+<text x="64" y="566" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Budget review, June</text>
+<text x="64" y="582" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">Table · updated 1h ago</text>
+<text x="262" y="573" font-size="16" font-weight="700" fill="#5B5675" text-anchor="end">›</text>
+<rect x="20" y="604" width="258" height="0" rx="0" fill="#F7F7FC"/>
+<rect x="16" y="586" width="266" height="48" rx="24" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="616" font-size="13" font-weight="500" fill="#5B5675" text-anchor="start">Ask Lumen…</text>
+<circle cx="222" cy="610" r="16" fill="#E6F7F4"/>
+<text x="222" y="616" font-size="12" font-weight="700" fill="#0B8F84" text-anchor="middle">◉</text>
+<circle cx="258" cy="610" r="17" fill="#6D4AFF"/>
+<text x="258" y="616" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">↑</text>
+</g></g></g>
+<g transform="translate(408,150)">
+<rect x="6" y="14" width="312" height="660" rx="46" fill="#191430" opacity="0.16"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#17141F"/>
+<clipPath id="p2"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#p2)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="#F7F7FC"/>
+<text x="22" y="28" font-size="12" font-weight="700" fill="#191430" text-anchor="start">9:41</text>
+<text x="276" y="28" font-size="11" font-weight="700" fill="#5B5675" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#17141F"/>
+<text x="20" y="66" font-size="15" font-weight="800" fill="#191430" text-anchor="start">‹  Weekend plan</text>
+<rect x="196" y="48" width="82" height="30" rx="15" fill="#EFEBFF"/>
+<text x="237.0" y="68" font-size="11.5" font-weight="700" fill="#6D4AFF" text-anchor="middle">✦ AI CARD</text>
+<rect x="20" y="84" width="258" height="44" rx="18" fill="#6D4AFF"/>
+<text x="36" y="103" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="start">Plan a calm 2-day Lisbon trip</text>
+<text x="36" y="119" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="start">under €400, near the tram.</text>
+<circle cx="30" cy="150" r="5" fill="#0B8F84"/>
+<circle cx="46" cy="150" r="5" fill="#0B8F84" opacity="0.55"/>
+<circle cx="62" cy="150" r="5" fill="#0B8F84" opacity="0.28"/>
+<text x="76" y="155" font-size="11.5" font-weight="600" fill="#0B8F84" text-anchor="start">Streaming card components…</text>
+<rect x="20" y="168" width="258" height="252" rx="24" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<rect x="20" y="168" width="258" height="74" rx="24" fill="url(#hero)"/>
+<rect x="20" y="218" width="258" height="24" rx="0" fill="url(#hero)"/>
+<text x="38" y="196" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="start">Lisbon · 2 days</text>
+<text x="38" y="218" font-size="12" font-weight="600" fill="#EDE9FF" text-anchor="start">Sat 14 – Sun 15 · 2 guests</text>
+<rect x="196" y="184" width="64" height="30" rx="15" fill="#FFFFFF"/>
+<text x="228.0" y="204" font-size="11.5" font-weight="700" fill="#6D4AFF" text-anchor="middle">€372 total</text>
+<circle cx="42" cy="262" r="12" fill="#EFEBFF"/>
+<text x="42" y="266" font-size="10" font-weight="800" fill="#6D4AFF" text-anchor="middle">1</text>
+<text x="64" y="261" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Stay · Alfama loft</text>
+<text x="64" y="276" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">2 nights · tram 28 at door</text>
+<text x="262" y="266" font-size="12.5" font-weight="800" fill="#191430" text-anchor="end">€148</text>
+<circle cx="42" cy="300" r="12" fill="#E6F7F4"/>
+<text x="42" y="304" font-size="10" font-weight="800" fill="#0B8F84" text-anchor="middle">2</text>
+<text x="64" y="299" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Food · 4 spots</text>
+<text x="64" y="314" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">Pastéis, market lunch</text>
+<text x="262" y="304" font-size="12.5" font-weight="800" fill="#191430" text-anchor="end">€96</text>
+<circle cx="42" cy="338" r="12" fill="#EFEBFF"/>
+<text x="42" y="342" font-size="10" font-weight="800" fill="#6D4AFF" text-anchor="middle">3</text>
+<text x="64" y="337" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Transit pass</text>
+<text x="64" y="352" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">48h metro + tram</text>
+<text x="262" y="342" font-size="12.5" font-weight="800" fill="#191430" text-anchor="end">€28</text>
+<circle cx="42" cy="376" r="12" fill="#E6F7F4"/>
+<text x="42" y="380" font-size="10" font-weight="800" fill="#0B8F84" text-anchor="middle">4</text>
+<text x="64" y="375" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Buffer &amp; tickets</text>
+<text x="64" y="390" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">Fado night, viewpoints</text>
+<text x="262" y="380" font-size="12.5" font-weight="800" fill="#191430" text-anchor="end">€100</text>
+<text x="20" y="452" font-size="11" font-weight="800" fill="#5B5675" text-anchor="start" letter-spacing="1.2">SPEND BY DAY</text>
+<text x="20" y="480" font-size="11.5" font-weight="700" fill="#5B5675" text-anchor="start">Sat</text>
+<rect x="56" y="466" width="150" height="16" rx="8" fill="#ECEAF6"/>
+<rect x="56" y="466" width="118" height="16" rx="8" fill="#6D4AFF"/>
+<text x="278" y="480" font-size="12" font-weight="800" fill="#191430" text-anchor="end">€186</text>
+<text x="20" y="510" font-size="11.5" font-weight="700" fill="#5B5675" text-anchor="start">Sun</text>
+<rect x="56" y="496" width="150" height="16" rx="8" fill="#ECEAF6"/>
+<rect x="56" y="496" width="96" height="16" rx="8" fill="#0B8F84"/>
+<text x="278" y="510" font-size="12" font-weight="800" fill="#191430" text-anchor="end">€186</text>
+<rect x="20" y="534" width="124" height="46" rx="16" fill="#6D4AFF"/>
+<text x="82" y="562" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">Save plan</text>
+<rect x="154" y="534" width="124" height="46" rx="16" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="216" y="562" font-size="13" font-weight="800" fill="#6D4AFF" text-anchor="middle">Refine ✎</text>
+<text x="149" y="606" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="middle">Generated card · check prices before booking</text>
+</g></g></g>
+<g transform="translate(756,150)">
+<rect x="6" y="14" width="312" height="660" rx="46" fill="#191430" opacity="0.16"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#17141F"/>
+<clipPath id="p3"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#p3)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="#F7F7FC"/>
+<text x="22" y="28" font-size="12" font-weight="700" fill="#191430" text-anchor="start">9:41</text>
+<text x="276" y="28" font-size="11" font-weight="700" fill="#5B5675" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#17141F"/>
+<text x="20" y="66" font-size="15" font-weight="800" fill="#191430" text-anchor="start">‹  Answer</text>
+<rect x="178" y="48" width="100" height="30" rx="15" fill="#E6F7F4"/>
+<text x="228.0" y="68" font-size="11.5" font-weight="700" fill="#0B8F84" text-anchor="middle">✓ 3 SOURCES</text>
+<rect x="20" y="84" width="258" height="150" rx="22" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="112" font-size="13" font-weight="500" fill="#191430" text-anchor="start">Tram 28 is the scenic route</text>
+<text x="36" y="133" font-size="13" font-weight="500" fill="#191430" text-anchor="start">through Alfama and Graça,</text>
+<text x="36" y="154" font-size="13" font-weight="500" fill="#191430" text-anchor="start">best before 9am to avoid</text>
+<text x="36" y="175" font-size="13" font-weight="500" fill="#191430" text-anchor="start">queues. [1] A 48-hour pass</text>
+<text x="36" y="196" font-size="13" font-weight="500" fill="#191430" text-anchor="start">covers metro, tram and the</text>
+<text x="36" y="217" font-size="13" font-weight="500" fill="#191430" text-anchor="start">Santa Justa lift. [2]</text>
+<rect x="36" y="196" width="86" height="30" rx="15" fill="#E6F7F4"/>
+<text x="79.0" y="216" font-size="11.5" font-weight="700" fill="#0B8F84" text-anchor="middle">Confidence 92%</text>
+<text x="20" y="264" font-size="11" font-weight="800" fill="#5B5675" text-anchor="start" letter-spacing="1.5">SOURCES</text>
+<rect x="20" y="280" width="258" height="70" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="46" cy="315" r="16" fill="#EFEBFF"/>
+<text x="46" y="320" font-size="12" font-weight="800" fill="#6D4AFF" text-anchor="middle">1</text>
+<text x="72" y="304" font-size="11" font-weight="700" fill="#6D4AFF" text-anchor="start">visitlisboa.com</text>
+<text x="72" y="322" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Tram 28 route &amp; stops</text>
+<text x="72" y="338" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">Updated May 2026</text>
+<text x="262" y="320" font-size="14" font-weight="800" fill="#5B5675" text-anchor="end">↗</text>
+<rect x="20" y="362" width="258" height="70" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="46" cy="397" r="16" fill="#EFEBFF"/>
+<text x="46" y="402" font-size="12" font-weight="800" fill="#0B8F84" text-anchor="middle">2</text>
+<text x="72" y="386" font-size="11" font-weight="700" fill="#0B8F84" text-anchor="start">carris.pt</text>
+<text x="72" y="404" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">48h pass · fares &amp; validity</text>
+<text x="72" y="420" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">Official operator</text>
+<text x="262" y="402" font-size="14" font-weight="800" fill="#5B5675" text-anchor="end">↗</text>
+<rect x="20" y="444" width="258" height="70" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<circle cx="46" cy="479" r="16" fill="#FFF3D6"/>
+<text x="46" y="484" font-size="12" font-weight="800" fill="#9A6B00" text-anchor="middle">3</text>
+<text x="72" y="468" font-size="11" font-weight="700" fill="#9A6B00" text-anchor="start">timeout.com/lisbon</text>
+<text x="72" y="486" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Alfama food guide</text>
+<text x="72" y="502" font-size="10.5" font-weight="500" fill="#5B5675" text-anchor="start">Editorial · checked Jun</text>
+<text x="262" y="484" font-size="14" font-weight="800" fill="#5B5675" text-anchor="end">↗</text>
+<rect x="20" y="534" width="258" height="52" rx="18" fill="#FFF8E6" stroke="#F2D98C" stroke-width="1.5"/>
+<text x="36" y="556" font-size="12" font-weight="700" fill="#7A5A00" text-anchor="start">⚠  Prices change. Lumen flags</text>
+<text x="36" y="574" font-size="12" font-weight="500" fill="#7A5A00" text-anchor="start">anything it could not verify.</text>
+<rect x="20" y="598" width="258" height="40" rx="16" fill="#6D4AFF"/>
+<text x="149" y="623" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">Ask a follow-up</text>
+</g></g></g>
+<g transform="translate(1104,150)">
+<rect x="6" y="14" width="312" height="660" rx="46" fill="#191430" opacity="0.16"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#17141F"/>
+<clipPath id="p4"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#p4)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="#F7F7FC"/>
+<text x="22" y="28" font-size="12" font-weight="700" fill="#191430" text-anchor="start">9:41</text>
+<text x="276" y="28" font-size="11" font-weight="700" fill="#5B5675" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#17141F"/>
+<text x="20" y="66" font-size="15" font-weight="800" fill="#191430" text-anchor="start">‹  Voice</text>
+<rect x="188" y="48" width="90" height="30" rx="15" fill="#FFE9E9"/>
+<text x="233.0" y="68" font-size="11.5" font-weight="700" fill="#B3261E" text-anchor="middle">● LISTENING</text>
+<circle cx="149" cy="168" r="62" fill="#EFEBFF"/>
+<circle cx="149" cy="168" r="46" fill="#6D4AFF"/>
+<text x="149" y="180" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">◉</text>
+<rect x="38" y="277.0" width="7" height="18" rx="3.5" fill="#0B8F84"/>
+<rect x="51" y="269.0" width="7" height="34" rx="3.5" fill="#6D4AFF"/>
+<rect x="64" y="260.0" width="7" height="52" rx="3.5" fill="#6D4AFF"/>
+<rect x="77" y="272.0" width="7" height="28" rx="3.5" fill="#0B8F84"/>
+<rect x="90" y="254.0" width="7" height="64" rx="3.5" fill="#6D4AFF"/>
+<rect x="103" y="265.0" width="7" height="42" rx="3.5" fill="#6D4AFF"/>
+<rect x="116" y="249.0" width="7" height="74" rx="3.5" fill="#0B8F84"/>
+<rect x="129" y="267.0" width="7" height="38" rx="3.5" fill="#6D4AFF"/>
+<rect x="142" y="257.0" width="7" height="58" rx="3.5" fill="#6D4AFF"/>
+<rect x="155" y="274.0" width="7" height="24" rx="3.5" fill="#0B8F84"/>
+<rect x="168" y="263.0" width="7" height="46" rx="3.5" fill="#6D4AFF"/>
+<rect x="181" y="253.0" width="7" height="66" rx="3.5" fill="#6D4AFF"/>
+<rect x="194" y="270.0" width="7" height="32" rx="3.5" fill="#0B8F84"/>
+<rect x="207" y="261.0" width="7" height="50" rx="3.5" fill="#6D4AFF"/>
+<rect x="220" y="275.0" width="7" height="22" rx="3.5" fill="#6D4AFF"/>
+<rect x="233" y="266.0" width="7" height="40" rx="3.5" fill="#0B8F84"/>
+<rect x="246" y="258.0" width="7" height="56" rx="3.5" fill="#6D4AFF"/>
+<rect x="259" y="271.0" width="7" height="30" rx="3.5" fill="#6D4AFF"/>
+<text x="149" y="340" font-size="15" font-weight="700" fill="#191430" text-anchor="middle">“Add a fado night on Saturday</text>
+<text x="149" y="364" font-size="15" font-weight="700" fill="#191430" text-anchor="middle">and keep Sunday slow…”</text>
+<text x="149" y="392" font-size="11.5" font-weight="500" fill="#5B5675" text-anchor="middle">Live transcript · tap a word to edit</text>
+<rect x="28" y="414" width="80" height="30" rx="15" fill="#EFEBFF"/>
+<text x="68.0" y="434" font-size="11.5" font-weight="700" fill="#6D4AFF" text-anchor="middle">EN · English</text>
+<rect x="116" y="414" width="80" height="30" rx="15" fill="#E6F7F4"/>
+<text x="156.0" y="434" font-size="11.5" font-weight="700" fill="#0B8F84" text-anchor="middle">Captions on</text>
+<rect x="204" y="414" width="80" height="30" rx="15" fill="#EFEBFF"/>
+<text x="244.0" y="434" font-size="11.5" font-weight="700" fill="#6D4AFF" text-anchor="middle">Noise filter</text>
+<rect x="20" y="462" width="258" height="64" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="486" font-size="11" font-weight="800" fill="#5B5675" text-anchor="start">Understood as</text>
+<text x="36" y="508" font-size="12.5" font-weight="700" fill="#191430" text-anchor="start">Edit plan → add event Sat 21:00</text>
+<circle cx="74" cy="582" r="26" fill="#FFFFFF"/>
+<text x="74" y="588" font-size="16" font-weight="800" fill="#B3261E" text-anchor="middle">✕</text>
+<text x="74" y="626" font-size="11" font-weight="600" fill="#5B5675" text-anchor="middle">Cancel</text>
+<circle cx="149" cy="582" r="30" fill="#6D4AFF"/>
+<text x="149" y="589" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">✓</text>
+<text x="149" y="626" font-size="11" font-weight="700" fill="#6D4AFF" text-anchor="middle">Send</text>
+<circle cx="224" cy="582" r="26" fill="#FFFFFF"/>
+<text x="224" y="588" font-size="13" font-weight="800" fill="#191430" text-anchor="middle">❚❚</text>
+<text x="224" y="626" font-size="11" font-weight="600" fill="#5B5675" text-anchor="middle">Pause</text>
+</g></g></g>
+<g transform="translate(1452,150)">
+<rect x="6" y="14" width="312" height="660" rx="46" fill="#191430" opacity="0.16"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#17141F"/>
+<clipPath id="p5"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#p5)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="#F7F7FC"/>
+<text x="22" y="28" font-size="12" font-weight="700" fill="#191430" text-anchor="start">9:41</text>
+<text x="276" y="28" font-size="11" font-weight="700" fill="#5B5675" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#17141F"/>
+<text x="20" y="66" font-size="15" font-weight="800" fill="#191430" text-anchor="start">‹  Settings</text>
+<text x="20" y="96" font-size="20" font-weight="800" fill="#191430" text-anchor="start">Accessibility</text>
+<text x="20" y="118" font-size="12.5" font-weight="500" fill="#5B5675" text-anchor="start">Make Lumen work your way.</text>
+<rect x="20" y="136" width="258" height="56" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="160" font-size="13" font-weight="800" fill="#191430" text-anchor="start">Large text</text>
+<text x="36" y="178" font-size="11" font-weight="500" fill="#5B5675" text-anchor="start">Scales cards &amp; chat</text>
+<rect x="216" y="151" width="46" height="26" rx="13" fill="#6D4AFF"/>
+<circle cx="249" cy="164" r="10" fill="#FFFFFF"/>
+<rect x="20" y="202" width="258" height="56" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="226" font-size="13" font-weight="800" fill="#191430" text-anchor="start">High contrast</text>
+<text x="36" y="244" font-size="11" font-weight="500" fill="#5B5675" text-anchor="start">Stronger text &amp; borders</text>
+<rect x="216" y="217" width="46" height="26" rx="13" fill="#6D4AFF"/>
+<circle cx="249" cy="230" r="10" fill="#FFFFFF"/>
+<rect x="20" y="268" width="258" height="56" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="292" font-size="13" font-weight="800" fill="#191430" text-anchor="start">Reduce motion</text>
+<text x="36" y="310" font-size="11" font-weight="500" fill="#5B5675" text-anchor="start">Calm streaming, no bounce</text>
+<rect x="216" y="283" width="46" height="26" rx="13" fill="#CFC9E6"/>
+<circle cx="229" cy="296" r="10" fill="#FFFFFF"/>
+<rect x="20" y="334" width="258" height="56" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="358" font-size="13" font-weight="800" fill="#191430" text-anchor="start">Captions for voice</text>
+<text x="36" y="376" font-size="11" font-weight="500" fill="#5B5675" text-anchor="start">Always show transcript</text>
+<rect x="216" y="349" width="46" height="26" rx="13" fill="#6D4AFF"/>
+<circle cx="249" cy="362" r="10" fill="#FFFFFF"/>
+<rect x="20" y="400" width="258" height="56" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="424" font-size="13" font-weight="800" fill="#191430" text-anchor="start">Haptics</text>
+<text x="36" y="442" font-size="11" font-weight="500" fill="#5B5675" text-anchor="start">Gentle taps on actions</text>
+<rect x="216" y="415" width="46" height="26" rx="13" fill="#CFC9E6"/>
+<circle cx="229" cy="428" r="10" fill="#FFFFFF"/>
+<text x="20" y="486" font-size="11" font-weight="800" fill="#5B5675" text-anchor="start" letter-spacing="1.5">TEXT SIZE</text>
+<rect x="20" y="500" width="258" height="64" rx="18" fill="#FFFFFF" stroke="#E4E1F2" stroke-width="1.5"/>
+<text x="36" y="528" font-size="13" font-weight="700" fill="#5B5675" text-anchor="start">A</text>
+<text x="246" y="532" font-size="22" font-weight="800" fill="#191430" text-anchor="start">A</text>
+<rect x="58" y="522" width="172" height="8" rx="4" fill="#ECEAF6"/>
+<rect x="58" y="522" width="118" height="8" rx="4" fill="#6D4AFF"/>
+<circle cx="176" cy="526" r="13" fill="#FFFFFF"/>
+<circle cx="176" cy="526" r="13" fill="#6D4AFF"/>
+<circle cx="176" cy="526" r="12" fill="#FFFFFF" stroke="#6D4AFF" stroke-width="3"/>
+<text x="36" y="552" font-size="11" font-weight="600" fill="#0B8F84" text-anchor="start">Preview: card text at 115%</text>
+<rect x="20" y="580" width="258" height="52" rx="18" fill="#EFEBFF"/>
+<text x="36" y="602" font-size="12.5" font-weight="800" fill="#6D4AFF" text-anchor="start">◎  WCAG 2.2 AA target</text>
+<text x="36" y="620" font-size="11" font-weight="600" fill="#5B5675" text-anchor="start">44pt targets · focus order labelled</text>
+</g></g></g>
+<text x="216" y="848" font-size="16" font-weight="800" fill="#191430" text-anchor="middle">1 · Chat home</text>
+<text x="216" y="872" font-size="12.5" font-weight="500" fill="#5B5675" text-anchor="middle">Prompt starters, recent threads</text>
+<text x="564" y="848" font-size="16" font-weight="800" fill="#191430" text-anchor="middle">2 · Generative card</text>
+<text x="564" y="872" font-size="12.5" font-weight="500" fill="#5B5675" text-anchor="middle">UI streamed as structured cards</text>
+<text x="912" y="848" font-size="16" font-weight="800" fill="#191430" text-anchor="middle">3 · Source citations</text>
+<text x="912" y="872" font-size="12.5" font-weight="500" fill="#5B5675" text-anchor="middle">Every claim traceable</text>
+<text x="1260" y="848" font-size="16" font-weight="800" fill="#191430" text-anchor="middle">4 · Voice input</text>
+<text x="1260" y="872" font-size="12.5" font-weight="500" fill="#5B5675" text-anchor="middle">Hands-free, live transcript</text>
+<text x="1608" y="848" font-size="16" font-weight="800" fill="#191430" text-anchor="middle">5 · Accessibility</text>
+<text x="1608" y="872" font-size="12.5" font-weight="500" fill="#5B5675" text-anchor="middle">Settings people actually use</text>
+<text x="912" y="918" font-size="12.5" font-weight="600" fill="#5B5675" text-anchor="middle">Original UI concept · illustrative content · Faryal Anum — Software Engineer &amp; Graphic Designer</text>
+</svg>
