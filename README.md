@@ -71,6 +71,28 @@ An AI assistant that replies with structured, actionable cards instead of plain 
 
 Full design notes, flows, and WCAG 2.2 AA accessibility decisions live in [docs/ai-assistant-design.md](docs/ai-assistant-design.md); design tokens, component specs, and a sample generated-card payload are in [examples/ai-assistant-components.json](examples/ai-assistant-components.json), with a standalone preview at [examples/ai-assistant-components.html](examples/ai-assistant-components.html).
 
+---
+
+## Aurora Glass · Liquid Glass wellness banking
+
+![Aurora Glass liquid glass banking app screens](assets/aurora-glass-board.svg)
+
+A calm wellness banking concept built on the liquid glass material: translucent layered cards with backdrop blur, a saturation boost, and bright edge highlights float over a living aurora gradient in deep indigo, teal, aurora green, and violet. Money is presented gently, a budget ring that says "on track", insights written as calm sentences, and accessible glass treated as a first class screen with a designed solid fallback instead of an afterthought.
+
+| Screen | What it does |
+|---|---|
+| Home dashboard | Glass balance card with month change chip, December budget spending ring, quick actions, recent activity |
+| Card controls | Gradient glass card visual, freeze toggle, ATM, online, and contactless limit sliders |
+| Insights | Category donut with legend, top category bars, weekly spending chart, one calm written insight |
+| Send money | Recent contacts, selected recipient card, large amount with fee note, glass amount keypad |
+| Settings / accessibility | Solid fallback preview, reduce transparency, large text, high contrast, and reduce motion toggles, glass intensity slider |
+
+**Palette:** ![#1B1F4B](https://img.shields.io/badge/-%231B1F4B-1B1F4B) `#1B1F4B` deep indigo · ![#7C5CFC](https://img.shields.io/badge/-%237C5CFC-7C5CFC) `#7C5CFC` violet · ![#4CC9F0](https://img.shields.io/badge/-%234CC9F0-4CC9F0) `#4CC9F0` sky · ![#0FB5A8](https://img.shields.io/badge/-%230FB5A8-0FB5A8) `#0FB5A8` teal · ![#2EE6A8](https://img.shields.io/badge/-%232EE6A8-2EE6A8) `#2EE6A8` aurora green
+
+**Typography:** Inter, tabular figures for every amount, letter spaced micro labels for card eyebrows.
+
+Full design notes, liquid glass material rules, Flutter implementation notes, and WCAG 2.2 AA accessibility decisions live in [docs/aurora-glass-design.md](docs/aurora-glass-design.md); design tokens are in [examples/aurora-glass-tokens.json](examples/aurora-glass-tokens.json), with a standalone glass component preview, including a working reduce transparency toggle, at [examples/aurora-glass-components.html](examples/aurora-glass-components.html).
+
 ## Forkful · Food delivery
 
 ![Forkful food delivery app screens](assets/forkful-food-delivery.svg)
