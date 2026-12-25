@@ -1,0 +1,453 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1824 940" width="1824" height="940" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Aurora Glass liquid glass wellness banking app screens</title><desc id="desc">Five phone screens: home dashboard with glass balance card and spending ring, card controls, insights, send money, and accessibility settings for glass UI.</desc>
+<defs>
+<linearGradient id="boardBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14173F"/><stop offset="0.45" stop-color="#1D2A6B"/><stop offset="0.78" stop-color="#0E4A5E"/><stop offset="1" stop-color="#0B3B4F"/></linearGradient>
+<linearGradient id="scrA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23265D"/><stop offset="0.55" stop-color="#173B6E"/><stop offset="1" stop-color="#0C5A5E"/></linearGradient>
+<linearGradient id="scrB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A2066"/><stop offset="0.55" stop-color="#1B2F6B"/><stop offset="1" stop-color="#0E5560"/></linearGradient>
+<linearGradient id="scrC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D2A6B"/><stop offset="0.6" stop-color="#143A63"/><stop offset="1" stop-color="#0B4F57"/></linearGradient>
+<linearGradient id="scrD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26206B"/><stop offset="0.55" stop-color="#173A6E"/><stop offset="1" stop-color="#0C5A52"/></linearGradient>
+<linearGradient id="scrE" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B1F4B"/><stop offset="0.6" stop-color="#1D2A6B"/><stop offset="1" stop-color="#0E4A5E"/></linearGradient>
+<linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFC"/><stop offset="0.55" stop-color="#3E7BFA"/><stop offset="1" stop-color="#0FB5A8"/></linearGradient>
+<linearGradient id="btnGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2EE6A8"/><stop offset="1" stop-color="#0FB5A8"/></linearGradient>
+<linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EE6A8"/><stop offset="1" stop-color="#4CC9F0"/></linearGradient>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+</defs>
+<rect x="0" y="0" width="1824" height="940" rx="0" fill="url(#boardBg)"/>
+<g filter="url(#soft)"><circle cx="240" cy="60" r="190" fill="#2EE6A8" opacity="0.35"/><circle cx="900" cy="-40" r="220" fill="#7C5CFC" opacity="0.4"/><circle cx="1620" cy="120" r="200" fill="#0FB5A8" opacity="0.35"/><circle cx="1500" cy="920" r="190" fill="#4CC9F0" opacity="0.28"/><circle cx="300" cy="940" r="170" fill="#7C5CFC" opacity="0.3"/></g>
+<rect x="60" y="44" width="48" height="6" rx="3" fill="#2EE6A8"/>
+<text x="60" y="98" font-size="42" font-weight="800" fill="#FFFFFF" text-anchor="start">Aurora Glass</text>
+<text x="60" y="126" font-size="16" font-weight="600" fill="#C7CBE8" text-anchor="start">Liquid Glass wellness banking  ·  translucent layers, calm money, accessible glass</text>
+<text x="1764" y="98" font-size="16" font-weight="600" fill="#C7CBE8" text-anchor="end">Wellness banking · UI concept</text>
+<rect x="1484" y="110" width="280" height="30" rx="15" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1624" y="130" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5 SCREENS · LIQUID GLASS SYSTEM</text>
+<g transform="translate(60,150)">
+<rect x="6" y="16" width="312" height="660" rx="46" fill="#05061C" opacity="0.45"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#10122E"/>
+<clipPath id="ag1"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#ag1)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="url(#scrA)"/>
+<circle cx="260" cy="90" r="90" fill="#2EE6A8" opacity="0.28"/>
+<circle cx="20" cy="300" r="80" fill="#7C5CFC" opacity="0.3"/>
+<circle cx="270" cy="560" r="90" fill="#4CC9F0" opacity="0.22"/>
+<path d="M-20 120 C 70 40, 150 170, 320 60 L320 0 L-20 0 Z" fill="#2EE6A8" opacity="0.14"/>
+<path d="M-20 170 C 90 90, 190 210, 320 110 L320 40 C 190 140, 80 30, -20 90 Z" fill="#7C5CFC" opacity="0.16"/>
+<text x="22" y="30" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">9:41</text>
+<text x="276" y="30" font-size="10.5" font-weight="700" fill="#C7CBE8" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#0B0D2A" opacity="0.85"/>
+<circle cx="42" cy="72" r="20" fill="#7C5CFC"/>
+<circle cx="42" cy="72" r="20" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="42" y="77" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="72" y="66" font-size="12" font-weight="600" fill="#C7CBE8" text-anchor="start">Good evening</text>
+<text x="72" y="87" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="start">Ayesha</text>
+<circle cx="260" cy="72" r="18" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="1"/>
+<text x="260" y="78" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">◐</text>
+<rect x="20" y="114" width="258" height="146" rx="26" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="108" width="258" height="146" rx="26" fill="#FFFFFF" opacity="0.18" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="38.2" y1="109.2" x2="259.8" y2="109.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="136" font-size="10.5" font-weight="800" fill="#C7CBE8" text-anchor="start" letter-spacing="1.6">TOTAL BALANCE</text>
+<text x="38" y="172" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start">$12,480.60</text>
+<rect x="38" y="186" width="128" height="26" rx="13" fill="#FFFFFF" opacity="0.22" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="102.0" y="203" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">▲ $842 this month</text>
+<text x="260" y="204" font-size="12" font-weight="700" fill="#E6E9FF" text-anchor="end">•••• 4021</text>
+<text x="38" y="232" font-size="11" font-weight="600" fill="#C7CBE8" text-anchor="start">Everyday account · USD</text>
+<rect x="20" y="274" width="258" height="104" rx="24" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="268" width="258" height="104" rx="24" fill="#FFFFFF" opacity="0.15" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="36.8" y1="269.2" x2="261.2" y2="269.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<circle cx="72" cy="320" r="34" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+<circle cx="72" cy="320" r="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="10"/>
+<circle cx="72" cy="320" r="34" fill="none" stroke="url(#ringGrad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="145.3 213.6" transform="rotate(-90 72 320)"/>
+<text x="72" y="326" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">68%</text>
+<text x="122" y="300" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="start">December budget</text>
+<text x="122" y="322" font-size="12" font-weight="600" fill="#C7CBE8" text-anchor="start">$1,840 of $2,700 spent</text>
+<rect x="122" y="332" width="92" height="26" rx="13" fill="#FFFFFF" opacity="0.2" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="168.0" y="349" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">● On track</text>
+<text x="20" y="404" font-size="10.5" font-weight="800" fill="#C7CBE8" text-anchor="start" letter-spacing="1.5">QUICK ACTIONS</text>
+<circle cx="49.0" cy="442" r="26" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="49.0" y="449" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">↑</text>
+<text x="49.0" y="484" font-size="11" font-weight="700" fill="#E6E9FF" text-anchor="middle">Send</text>
+<circle cx="115.6" cy="442" r="26" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="115.6" y="449" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">+</text>
+<text x="115.6" y="484" font-size="11" font-weight="700" fill="#E6E9FF" text-anchor="middle">Top up</text>
+<circle cx="182.2" cy="442" r="26" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="182.2" y="449" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">▭</text>
+<text x="182.2" y="484" font-size="11" font-weight="700" fill="#E6E9FF" text-anchor="middle">Pay</text>
+<circle cx="248.79999999999998" cy="442" r="26" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="248.79999999999998" y="449" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">•••</text>
+<text x="248.79999999999998" y="484" font-size="11" font-weight="700" fill="#E6E9FF" text-anchor="middle">More</text>
+<text x="20" y="514" font-size="10.5" font-weight="800" fill="#C7CBE8" text-anchor="start" letter-spacing="1.5">RECENT</text>
+<rect x="20" y="528" width="258" height="44" rx="18" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="522" width="258" height="44" rx="18" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="32.6" y1="523.2" x2="265.4" y2="523.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<circle cx="44" cy="544" r="14" fill="#FFFFFF" opacity="0.18"/>
+<text x="44" y="549" font-size="12" font-weight="800" fill="#2EE6A8" text-anchor="middle">◉</text>
+<text x="66" y="540" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Groceries · Market</text>
+<text x="66" y="556" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Today · Card ••4021</text>
+<text x="262" y="549" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="end">−$64.20</text>
+<rect x="18" y="580" width="262" height="54" rx="27" fill="#0A0C2E" opacity="0.28"/>
+<rect x="18" y="574" width="262" height="54" rx="27" fill="#FFFFFF" opacity="0.18" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="36.9" y1="575.2" x2="261.1" y2="575.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<rect x="24.0" y="582" width="54" height="38" rx="19" fill="#FFFFFF" opacity="0.22"/>
+<text x="51.0" y="598" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">⌂</text>
+<text x="51.0" y="614" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Home</text>
+<text x="116.5" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">▭</text>
+<text x="116.5" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Card</text>
+<text x="182.0" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">◔</text>
+<text x="182.0" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Insights</text>
+<text x="247.5" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">⚙</text>
+<text x="247.5" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">More</text>
+</g></g>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+</g>
+<g transform="translate(408,150)">
+<rect x="6" y="16" width="312" height="660" rx="46" fill="#05061C" opacity="0.45"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#10122E"/>
+<clipPath id="ag2"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#ag2)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="url(#scrB)"/>
+<circle cx="270" cy="140" r="90" fill="#7C5CFC" opacity="0.32"/>
+<circle cx="10" cy="420" r="80" fill="#2EE6A8" opacity="0.24"/>
+<circle cx="260" cy="600" r="80" fill="#4CC9F0" opacity="0.2"/>
+<path d="M-20 120 C 70 40, 150 170, 320 60 L320 0 L-20 0 Z" fill="#2EE6A8" opacity="0.14"/>
+<path d="M-20 170 C 90 90, 190 210, 320 110 L320 40 C 190 140, 80 30, -20 90 Z" fill="#7C5CFC" opacity="0.16"/>
+<text x="22" y="30" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">9:41</text>
+<text x="276" y="30" font-size="10.5" font-weight="700" fill="#C7CBE8" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#0B0D2A" opacity="0.85"/>
+<text x="20" y="66" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="start">Card</text>
+<text x="20" y="88" font-size="12" font-weight="600" fill="#C7CBE8" text-anchor="start">Everyday debit · controls</text>
+<rect x="20" y="104" width="258" height="152" rx="26" fill="url(#cardGrad)" opacity="0.92" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M20 210 C 90 150, 180 240, 278 170 L278 256 L20 256 Z" fill="#FFFFFF" opacity="0.14"/>
+<line x1="38" y1="105.5" x2="260" y2="105.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+<text x="38" y="134" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="2.5">AURORA</text>
+<text x="260" y="134" font-size="12" font-weight="700" fill="#E6E9FF" text-anchor="end">glass</text>
+<rect x="38" y="148" width="38" height="28" rx="7" fill="#FFD98A" opacity="0.95"/>
+<line x1="38" y1="162" x2="76" y2="162" stroke="#B8860B" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+<line x1="57" y1="148" x2="57" y2="176" stroke="#B8860B" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+<text x="38" y="208" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1">••••  ••••  ••••  4021</text>
+<text x="38" y="234" font-size="11" font-weight="700" fill="#E6E9FF" text-anchor="start" letter-spacing="1.2">A. RAHMAN</text>
+<text x="260" y="234" font-size="11" font-weight="700" fill="#E6E9FF" text-anchor="end">EXP 08/29</text>
+<rect x="20" y="278" width="258" height="62" rx="20" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="272" width="258" height="62" rx="20" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.0" y1="273.2" x2="264.0" y2="273.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<circle cx="48" cy="303" r="16" fill="#FFFFFF" opacity="0.18"/>
+<text x="48" y="308" font-size="14" font-weight="800" fill="#4CC9F0" text-anchor="middle">❄</text>
+<text x="74" y="298" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="start">Freeze card</text>
+<text x="74" y="317" font-size="11" font-weight="600" fill="#C7CBE8" text-anchor="start">Pause all payments instantly</text>
+<rect x="214" y="289" width="48" height="28" rx="14" fill="#FFFFFF" opacity="0.22" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="228" cy="303" r="11" fill="#FFFFFF"/>
+<rect x="20" y="354" width="258" height="150" rx="22" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="348" width="258" height="150" rx="22" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="35.4" y1="349.2" x2="262.6" y2="349.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="376" font-size="10.5" font-weight="800" fill="#C7CBE8" text-anchor="start" letter-spacing="1.5">LIMITS</text>
+<text x="38" y="398" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">ATM daily</text>
+<text x="260" y="398" font-size="11.5" font-weight="700" fill="#E6E9FF" text-anchor="end">$500 of $1,000</text>
+<rect x="38" y="406" width="222" height="7" rx="3.5" fill="#FFFFFF" opacity="0.22"/>
+<rect x="38" y="406" width="111.0" height="7" rx="3.5" fill="#2EE6A8"/>
+<circle cx="149.0" cy="409.5" r="10" fill="#FFFFFF" stroke="#2EE6A8" stroke-width="3"/>
+<text x="38" y="434" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Online daily</text>
+<text x="260" y="434" font-size="11.5" font-weight="700" fill="#E6E9FF" text-anchor="end">$2,000 of $3,000</text>
+<rect x="38" y="442" width="222" height="7" rx="3.5" fill="#FFFFFF" opacity="0.22"/>
+<rect x="38" y="442" width="148.74" height="7" rx="3.5" fill="#2EE6A8"/>
+<circle cx="186.74" cy="445.5" r="10" fill="#FFFFFF" stroke="#2EE6A8" stroke-width="3"/>
+<text x="38" y="470" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Contactless</text>
+<text x="260" y="470" font-size="11.5" font-weight="700" fill="#E6E9FF" text-anchor="end">$150 per tap</text>
+<rect x="38" y="478" width="222" height="7" rx="3.5" fill="#FFFFFF" opacity="0.22"/>
+<rect x="38" y="478" width="66.6" height="7" rx="3.5" fill="#2EE6A8"/>
+<circle cx="104.6" cy="481.5" r="10" fill="#FFFFFF" stroke="#2EE6A8" stroke-width="3"/>
+<rect x="20" y="518" width="258" height="52" rx="20" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="512" width="258" height="52" rx="20" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.0" y1="513.2" x2="264.0" y2="513.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="536" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="start">Online payments</text>
+<text x="38" y="553" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Shops and subscriptions</text>
+<rect x="214" y="524" width="48" height="28" rx="14" fill="#2EE6A8" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="248" cy="538" r="11" fill="#FFFFFF"/>
+<rect x="18" y="580" width="262" height="54" rx="27" fill="#0A0C2E" opacity="0.28"/>
+<rect x="18" y="574" width="262" height="54" rx="27" fill="#FFFFFF" opacity="0.18" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="36.9" y1="575.2" x2="261.1" y2="575.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="51.0" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">⌂</text>
+<text x="51.0" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Home</text>
+<rect x="89.5" y="582" width="54" height="38" rx="19" fill="#FFFFFF" opacity="0.22"/>
+<text x="116.5" y="598" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">▭</text>
+<text x="116.5" y="614" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Card</text>
+<text x="182.0" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">◔</text>
+<text x="182.0" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Insights</text>
+<text x="247.5" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">⚙</text>
+<text x="247.5" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">More</text>
+</g></g>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+</g>
+<g transform="translate(756,150)">
+<rect x="6" y="16" width="312" height="660" rx="46" fill="#05061C" opacity="0.45"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#10122E"/>
+<clipPath id="ag3"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#ag3)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="url(#scrC)"/>
+<circle cx="260" cy="80" r="85" fill="#0FB5A8" opacity="0.3"/>
+<circle cx="15" cy="340" r="75" fill="#7C5CFC" opacity="0.28"/>
+<circle cx="270" cy="590" r="85" fill="#2EE6A8" opacity="0.2"/>
+<path d="M-20 120 C 70 40, 150 170, 320 60 L320 0 L-20 0 Z" fill="#2EE6A8" opacity="0.14"/>
+<path d="M-20 170 C 90 90, 190 210, 320 110 L320 40 C 190 140, 80 30, -20 90 Z" fill="#7C5CFC" opacity="0.16"/>
+<text x="22" y="30" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">9:41</text>
+<text x="276" y="30" font-size="10.5" font-weight="700" fill="#C7CBE8" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#0B0D2A" opacity="0.85"/>
+<text x="20" y="66" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="start">Insights</text>
+<rect x="196" y="46" width="82" height="26" rx="13" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="237.0" y="63" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">December ▾</text>
+<text x="20" y="88" font-size="12" font-weight="600" fill="#C7CBE8" text-anchor="start">Where money went, calmly</text>
+<rect x="20" y="108" width="258" height="168" rx="24" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="102" width="258" height="168" rx="24" fill="#FFFFFF" opacity="0.15" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="36.8" y1="103.2" x2="261.2" y2="103.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<circle cx="88" cy="186" r="52" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="20"/>
+<circle cx="88" cy="186" r="52" fill="none" stroke="#2EE6A8" stroke-width="20" stroke-dasharray="120.2 206.6" stroke-dashoffset="-0.0" transform="rotate(-90 88 186)"/>
+<circle cx="88" cy="186" r="52" fill="none" stroke="#4CC9F0" stroke-width="20" stroke-dasharray="67.9 258.8" stroke-dashoffset="-124.2" transform="rotate(-90 88 186)"/>
+<circle cx="88" cy="186" r="52" fill="none" stroke="#7C5CFC" stroke-width="20" stroke-dasharray="54.8 271.9" stroke-dashoffset="-196.0" transform="rotate(-90 88 186)"/>
+<circle cx="88" cy="186" r="52" fill="none" stroke="#FFC857" stroke-width="20" stroke-dasharray="67.9 258.8" stroke-dashoffset="-254.8" transform="rotate(-90 88 186)"/>
+<text x="88" y="182" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">$1,840</text>
+<text x="88" y="202" font-size="11" font-weight="600" fill="#C7CBE8" text-anchor="middle">spent</text>
+<circle cx="168" cy="134" r="6" fill="#2EE6A8"/>
+<text x="182" y="138" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Food</text>
+<text x="262" y="138" font-size="12" font-weight="800" fill="#E6E9FF" text-anchor="end">38%</text>
+<circle cx="168" cy="168" r="6" fill="#4CC9F0"/>
+<text x="182" y="172" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Transport</text>
+<text x="262" y="172" font-size="12" font-weight="800" fill="#E6E9FF" text-anchor="end">22%</text>
+<circle cx="168" cy="202" r="6" fill="#7C5CFC"/>
+<text x="182" y="206" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Shopping</text>
+<text x="262" y="206" font-size="12" font-weight="800" fill="#E6E9FF" text-anchor="end">18%</text>
+<circle cx="168" cy="236" r="6" fill="#FFC857"/>
+<text x="182" y="240" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Bills</text>
+<text x="262" y="240" font-size="12" font-weight="800" fill="#E6E9FF" text-anchor="end">22%</text>
+<rect x="20" y="290" width="258" height="118" rx="22" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="284" width="258" height="118" rx="22" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="35.4" y1="285.2" x2="262.6" y2="285.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="310" font-size="10.5" font-weight="800" fill="#C7CBE8" text-anchor="start" letter-spacing="1.4">TOP CATEGORIES</text>
+<text x="38" y="334" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Groceries</text>
+<text x="260" y="334" font-size="11.5" font-weight="800" fill="#E6E9FF" text-anchor="end">$412</text>
+<rect x="118" y="325" width="92" height="8" rx="4" fill="#FFFFFF" opacity="0.18"/>
+<rect x="118" y="325" width="75.44" height="8" rx="4" fill="#2EE6A8"/>
+<text x="38" y="360" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Dining</text>
+<text x="260" y="360" font-size="11.5" font-weight="800" fill="#E6E9FF" text-anchor="end">$287</text>
+<rect x="118" y="351" width="92" height="8" rx="4" fill="#FFFFFF" opacity="0.18"/>
+<rect x="118" y="351" width="52.44" height="8" rx="4" fill="#4CC9F0"/>
+<text x="38" y="386" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Transit</text>
+<text x="260" y="386" font-size="11.5" font-weight="800" fill="#E6E9FF" text-anchor="end">$164</text>
+<rect x="118" y="377" width="92" height="8" rx="4" fill="#FFFFFF" opacity="0.18"/>
+<rect x="118" y="377" width="30.360000000000003" height="8" rx="4" fill="#7C5CFC"/>
+<rect x="20" y="422" width="258" height="104" rx="22" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="416" width="258" height="104" rx="22" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="35.4" y1="417.2" x2="262.6" y2="417.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="442" font-size="10.5" font-weight="800" fill="#C7CBE8" text-anchor="start" letter-spacing="1.4">THIS WEEK</text>
+<text x="260" y="442" font-size="11" font-weight="700" fill="#2EE6A8" text-anchor="end">avg $58/day</text>
+<rect x="42" y="474" width="18" height="26" rx="6" fill="#FFFFFF" opacity="0.35"/>
+<text x="51" y="514" font-size="10" font-weight="700" fill="#C7CBE8" text-anchor="middle">M</text>
+<rect x="74" y="462" width="18" height="38" rx="6" fill="#FFFFFF" opacity="0.35"/>
+<text x="83" y="514" font-size="10" font-weight="700" fill="#C7CBE8" text-anchor="middle">T</text>
+<rect x="106" y="470" width="18" height="30" rx="6" fill="#FFFFFF" opacity="0.35"/>
+<text x="115" y="514" font-size="10" font-weight="700" fill="#C7CBE8" text-anchor="middle">W</text>
+<rect x="138" y="454" width="18" height="46" rx="6" fill="#FFFFFF" opacity="0.35"/>
+<text x="147" y="514" font-size="10" font-weight="700" fill="#C7CBE8" text-anchor="middle">T</text>
+<rect x="170" y="442" width="18" height="58" rx="6" fill="#2EE6A8" opacity="1"/>
+<text x="179" y="514" font-size="10" font-weight="700" fill="#C7CBE8" text-anchor="middle">F</text>
+<rect x="202" y="458" width="18" height="42" rx="6" fill="#FFFFFF" opacity="0.35"/>
+<text x="211" y="514" font-size="10" font-weight="700" fill="#C7CBE8" text-anchor="middle">S</text>
+<rect x="234" y="476" width="18" height="24" rx="6" fill="#FFFFFF" opacity="0.35"/>
+<text x="243" y="514" font-size="10" font-weight="700" fill="#C7CBE8" text-anchor="middle">S</text>
+<rect x="20" y="538" width="258" height="34" rx="17" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="532" width="258" height="34" rx="17" fill="#FFFFFF" opacity="0.2" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="31.9" y1="533.2" x2="266.1" y2="533.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="149" y="554" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦ Dining down 12% vs November</text>
+<rect x="18" y="580" width="262" height="54" rx="27" fill="#0A0C2E" opacity="0.28"/>
+<rect x="18" y="574" width="262" height="54" rx="27" fill="#FFFFFF" opacity="0.18" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="36.9" y1="575.2" x2="261.1" y2="575.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="51.0" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">⌂</text>
+<text x="51.0" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Home</text>
+<text x="116.5" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">▭</text>
+<text x="116.5" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Card</text>
+<rect x="155.0" y="582" width="54" height="38" rx="19" fill="#FFFFFF" opacity="0.22"/>
+<text x="182.0" y="598" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">◔</text>
+<text x="182.0" y="614" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Insights</text>
+<text x="247.5" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">⚙</text>
+<text x="247.5" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">More</text>
+</g></g>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+</g>
+<g transform="translate(1104,150)">
+<rect x="6" y="16" width="312" height="660" rx="46" fill="#05061C" opacity="0.45"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#10122E"/>
+<clipPath id="ag4"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#ag4)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="url(#scrD)"/>
+<circle cx="265" cy="110" r="85" fill="#2EE6A8" opacity="0.26"/>
+<circle cx="15" cy="380" r="80" fill="#7C5CFC" opacity="0.3"/>
+<circle cx="265" cy="600" r="80" fill="#4CC9F0" opacity="0.2"/>
+<path d="M-20 120 C 70 40, 150 170, 320 60 L320 0 L-20 0 Z" fill="#2EE6A8" opacity="0.14"/>
+<path d="M-20 170 C 90 90, 190 210, 320 110 L320 40 C 190 140, 80 30, -20 90 Z" fill="#7C5CFC" opacity="0.16"/>
+<text x="22" y="30" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">9:41</text>
+<text x="276" y="30" font-size="10.5" font-weight="700" fill="#C7CBE8" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#0B0D2A" opacity="0.85"/>
+<text x="20" y="66" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="start">Send money</text>
+<text x="20" y="88" font-size="11.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Instant · no fee between Aurora accounts</text>
+<rect x="20" y="106" width="258" height="42" rx="21" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="100" width="258" height="42" rx="21" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.7" y1="101.2" x2="263.3" y2="101.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="126" font-size="12.5" font-weight="600" fill="#C7CBE8" text-anchor="start">⌕  Search people</text>
+<circle cx="52" cy="178" r="24" fill="#7C5CFC"/>
+<circle cx="52" cy="178" r="24" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="52" y="183" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">SM</text>
+<circle cx="52" cy="178" r="29" fill="none" stroke="#2EE6A8" stroke-width="2.5"/>
+<text x="52" y="218" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sara</text>
+<circle cx="118" cy="178" r="24" fill="#0FB5A8"/>
+<circle cx="118" cy="178" r="24" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="118" y="183" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">OK</text>
+<text x="118" y="218" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Omar</text>
+<circle cx="184" cy="178" r="24" fill="#3E7BFA"/>
+<circle cx="184" cy="178" r="24" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="184" y="183" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">LN</text>
+<text x="184" y="218" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Lena</text>
+<circle cx="250" cy="178" r="24" fill="#B45CFC"/>
+<circle cx="250" cy="178" r="24" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="250" y="183" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">JT</text>
+<text x="250" y="218" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Jonas</text>
+<rect x="20" y="238" width="258" height="56" rx="20" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="232" width="258" height="56" rx="20" fill="#FFFFFF" opacity="0.16" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.0" y1="233.2" x2="264.0" y2="233.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<circle cx="48" cy="260" r="17" fill="#7C5CFC"/>
+<circle cx="48" cy="260" r="17" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="48" y="265" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">SM</text>
+<text x="74" y="254" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="start">Sara Malik</text>
+<text x="74" y="272" font-size="11" font-weight="600" fill="#C7CBE8" text-anchor="start">Aurora ···· 8810</text>
+<rect x="196" y="246" width="66" height="26" rx="13" fill="#FFFFFF" opacity="0.22" stroke="#FFFFFF" stroke-width="0.8"/>
+<text x="229.0" y="263" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Instant</text>
+<text x="149" y="332" font-size="36" font-weight="800" fill="#FFFFFF" text-anchor="middle">$250.00</text>
+<text x="149" y="356" font-size="11.5" font-weight="600" fill="#C7CBE8" text-anchor="middle">Fee $0.00 · arrives in seconds</text>
+<rect x="36" y="378" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="36" y="372" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="45.8" y1="373.2" x2="92.2" y2="373.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="69" y="397" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="116" y="378" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="116" y="372" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="125.8" y1="373.2" x2="172.2" y2="373.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="149" y="397" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="196" y="378" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="196" y="372" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="205.8" y1="373.2" x2="252.2" y2="373.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="229" y="397" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="36" y="424" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="36" y="418" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="45.8" y1="419.2" x2="92.2" y2="419.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="69" y="443" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect x="116" y="424" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="116" y="418" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="125.8" y1="419.2" x2="172.2" y2="419.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="149" y="443" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<rect x="196" y="424" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="196" y="418" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="205.8" y1="419.2" x2="252.2" y2="419.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="229" y="443" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<rect x="36" y="470" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="36" y="464" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="45.8" y1="465.2" x2="92.2" y2="465.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="69" y="489" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<rect x="116" y="470" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="116" y="464" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="125.8" y1="465.2" x2="172.2" y2="465.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="149" y="489" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<rect x="196" y="470" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="196" y="464" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="205.8" y1="465.2" x2="252.2" y2="465.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="229" y="489" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+<rect x="36" y="516" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="36" y="510" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="45.8" y1="511.2" x2="92.2" y2="511.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="69" y="535" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">.</text>
+<rect x="116" y="516" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="116" y="510" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="125.8" y1="511.2" x2="172.2" y2="511.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="149" y="535" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">0</text>
+<rect x="196" y="516" width="66" height="38" rx="14" fill="#0A0C2E" opacity="0.28"/>
+<rect x="196" y="510" width="66" height="38" rx="14" fill="#FFFFFF" opacity="0.13" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="205.8" y1="511.2" x2="252.2" y2="511.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="229" y="535" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">⌫</text>
+<rect x="20" y="562" width="258" height="52" rx="18" fill="url(#btnGrad)"/>
+<text x="149" y="594" font-size="15" font-weight="800" fill="#063B33" text-anchor="middle">Continue  →</text>
+</g></g>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+</g>
+<g transform="translate(1452,150)">
+<rect x="6" y="16" width="312" height="660" rx="46" fill="#05061C" opacity="0.45"/>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="#10122E"/>
+<clipPath id="ag5"><rect x="7" y="7" width="298" height="646" rx="40"/></clipPath><g clip-path="url(#ag5)"><g transform="translate(7,7)">
+<rect x="0" y="0" width="298" height="646" rx="0" fill="url(#scrE)"/>
+<circle cx="260" cy="90" r="85" fill="#4CC9F0" opacity="0.26"/>
+<circle cx="15" cy="360" r="80" fill="#2EE6A8" opacity="0.22"/>
+<circle cx="265" cy="600" r="85" fill="#7C5CFC" opacity="0.3"/>
+<path d="M-20 120 C 70 40, 150 170, 320 60 L320 0 L-20 0 Z" fill="#2EE6A8" opacity="0.14"/>
+<path d="M-20 170 C 90 90, 190 210, 320 110 L320 40 C 190 140, 80 30, -20 90 Z" fill="#7C5CFC" opacity="0.16"/>
+<text x="22" y="30" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">9:41</text>
+<text x="276" y="30" font-size="10.5" font-weight="700" fill="#C7CBE8" text-anchor="end">5G  ▰▰▰</text>
+<rect x="118" y="12" width="62" height="18" rx="9" fill="#0B0D2A" opacity="0.85"/>
+<text x="20" y="66" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="start">Settings</text>
+<text x="20" y="88" font-size="12" font-weight="600" fill="#C7CBE8" text-anchor="start">Glass, your way</text>
+<rect x="20" y="102" width="258" height="76" rx="22" fill="#23265D" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="38" y1="103.5" x2="260" y2="103.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+<text x="38" y="128" font-size="9.5" font-weight="800" fill="#AEB4DE" text-anchor="start" letter-spacing="1.2">PREVIEW · SOLID FALLBACK</text>
+<text x="38" y="154" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="start">Balance  $12,480.60</text>
+<rect x="20" y="198" width="258" height="58" rx="20" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="192" width="258" height="58" rx="20" fill="#FFFFFF" opacity="0.15" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.0" y1="193.2" x2="264.0" y2="193.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="217" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="start">Reduce transparency</text>
+<text x="38" y="236" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Solid surfaces, stronger contrast</text>
+<rect x="214" y="207" width="48" height="28" rx="14" fill="#2EE6A8" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="248" cy="221" r="11" fill="#FFFFFF"/>
+<rect x="20" y="266" width="258" height="58" rx="20" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="260" width="258" height="58" rx="20" fill="#FFFFFF" opacity="0.15" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.0" y1="261.2" x2="264.0" y2="261.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="285" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="start">Large text</text>
+<text x="38" y="304" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Bigger labels across the app</text>
+<rect x="214" y="275" width="48" height="28" rx="14" fill="#2EE6A8" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="248" cy="289" r="11" fill="#FFFFFF"/>
+<rect x="20" y="334" width="258" height="58" rx="20" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="328" width="258" height="58" rx="20" fill="#FFFFFF" opacity="0.15" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.0" y1="329.2" x2="264.0" y2="329.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="353" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="start">High contrast</text>
+<text x="38" y="372" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Bolder text and outlines</text>
+<rect x="214" y="343" width="48" height="28" rx="14" fill="#FFFFFF" opacity="0.22" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="228" cy="357" r="11" fill="#FFFFFF"/>
+<rect x="20" y="402" width="258" height="58" rx="20" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="396" width="258" height="58" rx="20" fill="#FFFFFF" opacity="0.15" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="34.0" y1="397.2" x2="264.0" y2="397.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="421" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="start">Reduce motion</text>
+<text x="38" y="440" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Calm fades, no shimmer</text>
+<rect x="214" y="411" width="48" height="28" rx="14" fill="#2EE6A8" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="248" cy="425" r="11" fill="#FFFFFF"/>
+<rect x="20" y="474" width="258" height="86" rx="22" fill="#0A0C2E" opacity="0.28"/>
+<rect x="20" y="468" width="258" height="86" rx="22" fill="#FFFFFF" opacity="0.14" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="35.4" y1="469.2" x2="262.6" y2="469.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="38" y="494" font-size="10.5" font-weight="800" fill="#C7CBE8" text-anchor="start" letter-spacing="1.4">GLASS INTENSITY</text>
+<text x="260" y="494" font-size="12" font-weight="800" fill="#2EE6A8" text-anchor="end">40%</text>
+<rect x="38" y="510" width="222" height="7" rx="3.5" fill="#FFFFFF" opacity="0.22"/>
+<rect x="38" y="510" width="88.80000000000001" height="7" rx="3.5" fill="#2EE6A8"/>
+<circle cx="126.80000000000001" cy="513.5" r="10" fill="#FFFFFF" stroke="#2EE6A8" stroke-width="3"/>
+<text x="38" y="540" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="start">Clear</text>
+<text x="260" y="540" font-size="10.5" font-weight="600" fill="#C7CBE8" text-anchor="end">Frosted</text>
+<rect x="18" y="580" width="262" height="54" rx="27" fill="#0A0C2E" opacity="0.28"/>
+<rect x="18" y="574" width="262" height="54" rx="27" fill="#FFFFFF" opacity="0.18" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="36.9" y1="575.2" x2="261.1" y2="575.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+<text x="51.0" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">⌂</text>
+<text x="51.0" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Home</text>
+<text x="116.5" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">▭</text>
+<text x="116.5" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Card</text>
+<text x="182.0" y="598" font-size="15" font-weight="800" fill="#AEB4DE" text-anchor="middle">◔</text>
+<text x="182.0" y="614" font-size="9.5" font-weight="700" fill="#AEB4DE" text-anchor="middle">Insights</text>
+<rect x="220.5" y="582" width="54" height="38" rx="19" fill="#FFFFFF" opacity="0.22"/>
+<text x="247.5" y="598" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">⚙</text>
+<text x="247.5" y="614" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">More</text>
+</g></g>
+<rect x="0" y="0" width="312" height="660" rx="46" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+</g>
+<text x="216" y="848" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">01 · Home</text>
+<text x="216" y="872" font-size="12.5" font-weight="600" fill="#C7CBE8" text-anchor="middle">Glass balance + spending ring</text>
+<text x="564" y="848" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">02 · Card controls</text>
+<text x="564" y="872" font-size="12.5" font-weight="600" fill="#C7CBE8" text-anchor="middle">Freeze, limits, glass card</text>
+<text x="912" y="848" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">03 · Insights</text>
+<text x="912" y="872" font-size="12.5" font-weight="600" fill="#C7CBE8" text-anchor="middle">Categories + weekly rhythm</text>
+<text x="1260" y="848" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">04 · Send money</text>
+<text x="1260" y="872" font-size="12.5" font-weight="600" fill="#C7CBE8" text-anchor="middle">Contacts + amount keypad</text>
+<text x="1608" y="848" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">05 · Accessibility</text>
+<text x="1608" y="872" font-size="12.5" font-weight="600" fill="#C7CBE8" text-anchor="middle">Glass that adapts to you</text>
+<text x="912" y="916" font-size="12" font-weight="600" fill="#8E95C4" text-anchor="middle">Original concept · illustrative names and amounts · Inter type · liquid glass material system</text>
+</svg>
